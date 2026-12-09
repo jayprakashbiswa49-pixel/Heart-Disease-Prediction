@@ -41,8 +41,8 @@ Heart_Disease_Prediction/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
+[git clone YOUR_GITHUB_REPOSITORY_URL
+](https://github.com/jayprakashbiswa49-pixel/Heart-Disease-Prediction)```
 
 ### 2. Open the project folder
 
@@ -50,16 +50,13 @@ git clone YOUR_GITHUB_REPOSITORY_URL
 cd Heart_Disease_Prediction
 ```
 
-### 3. Install dependencies
 
-```bash
-pip install -r requirements.txt
 ```
 
-### 4. Run the application
+### 3. Run the application
 
 ```bash
-python app.py
+streamlit run app.py
 ```
 
 ## 💡 How It Works
